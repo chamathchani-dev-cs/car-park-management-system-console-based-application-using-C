@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1767037011 source:d:\msc in computer science\sem 1\computer programming\car park management system\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	<ctype.h>
+
